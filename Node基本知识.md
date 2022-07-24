@@ -5,3 +5,11 @@
 *http://registry.npmjs.org*
 ##### 用set换为阿里镜像：
 *npm config set registry http://registry.npm.taobao.org*
+#####  自动重启node服务工具
+nodemon -i nodemon
+```package.json配置
+scripts": {
+    "dev": "nodemon ./src/main.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+```
