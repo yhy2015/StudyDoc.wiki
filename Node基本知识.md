@@ -10,6 +10,7 @@
 
 #####  自动重启node服务工具
 nodemon -i nodemon
+f
 // 只安装在开发环境
 nodemon -i nodemon -D
 ```package.json配置
